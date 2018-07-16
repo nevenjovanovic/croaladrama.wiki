@@ -1,0 +1,19 @@
+# Croatian Latin drama: a repository of data on performances
+
+Neven Jovanović, Nina Čengić
+Faculty of Humanities and Social Sciences, University of Zagreb, Croatia
+
+## Background
+Most of the Latin drama in Croatia was written and performed in Jesuit colleges, in the period 1600-1800.
+
+In the Early Modern period, Croatia was part of the Kingdom of Hungary - actually, the Kingdom of Croatia and Hungary (in 1102 the two kingdoms were united under one crown). Through the monarch, the kingdom was part of the Habsburg Empire. A multiethnic state, it retained Latin as its administrative, legal, and to some extent intellectual and even popular, *lingua franca*; the non-Magyar nations embraced the language both as a clearly not-Hungarian, and as a symbol of their "ancient political rights" -- which, in the case of Croatia, included rights to a certain level of autonomy. The regions that are modern Croatia, however, were in 17th and 18th century divided among the Habsburg Austrian lands, the Hungarian Kingdom, the Venetian Republic, and the tiny Republic of Dubrovnik. In that region the Jesuit order was present from 1559, establishing colleges in the first third of the 17th century (Dubrovnik, Zagreb, Rijeka, Varaždin; Požega came later, in 1698). Jesuit colleges in Croatia were part of the Jesuit Austrian province.
+
+The Neo-Latin theatre in Croatia was not considered as a research subject at all until 2016. There are at least four reasons for the lack of interest. First, the theatre historians thought primarily about drama in the national language; second, they thought more about texts and their authors, and less about performances -- but there are few preserved texts of Neo-Latin theatre, and they are anonymous; third, the literary historians valued originality and beauty over mere functionality and engagement, they considered "educational theatre" as something of inherently little aesthetic value. Finally, there were ideological obstacles: Latin was perceived as language of the elite, "estranged from the people"; the role of religious orders in educating the nation was, for a long time, admitted only grudgingly and with suspicion.
+
+It turns out, however, that there are records for 686 performances of plays in Latin, the majority of them taking place from 1607 to 1805, in Jesuit colleges in Zagreb (304), Varaždin (175), Rijeka (121), and Požega (69).
+
+## Queries and RESTXQ pages
+Each query in the database is represented by a HTML page on the croala.ffzg.unizg.hr server. The page is rendered by a RESTXQ script.
+
+## The database
+Data on performances is collected in an XML database and analysed with BaseX running various XQuery scripts.
