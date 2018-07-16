@@ -12,6 +12,15 @@ The Neo-Latin theatre in Croatia was not considered as a research subject at all
 
 It turns out, however, that there are records for 686 performances of plays in Latin, the majority of them taking place from 1607 to 1805, in Jesuit colleges in Zagreb (304), Varaždin (175), Rijeka (121), and Požega (69).
 
+# Technical details on exploratory data analysis pages
+
+1. Landing page: [drama](http://croala.ffzg.unizg.hr/basex/drama)
+2. Performances in chronological order
+3. Performances by title
+4. Performances by place
+5. Thematic analysis
+2. List sources: [dramabib](http://croala.ffzg.unizg.hr/basex/dramabib)
+
 ## Queries and RESTXQ pages
 Each query in the database is represented by a HTML page on the croala.ffzg.unizg.hr server. The page is rendered by a RESTXQ script.
 
