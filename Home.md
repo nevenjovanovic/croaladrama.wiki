@@ -14,12 +14,12 @@ It turns out, however, that there are records for 686 performances of plays in L
 
 # Technical details on exploratory data analysis pages
 
-1. Landing page: [drama](http://croala.ffzg.unizg.hr/basex/drama)
-2. Performances in chronological order
-3. Performances by title
-4. Performances by place
-5. Thematic analysis
-2. List sources: [dramabib](http://croala.ffzg.unizg.hr/basex/dramabib)
+1. Landing page: [drama](http://croala.ffzg.unizg.hr/basex/drama), RESTXQ source script: [croalaDramaStart.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/croalaDramaStart.xq), main XQuery functions `drama:dramachrono3, drama:tablesaeculum`
+2. Performances in chronological order: [dramachrono2](http://croala.ffzg.unizg.hr/basex/dramachrono2), RESTXQ source script [DramataChrono2.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChrono2.xq), main XQuery function `drama:dramachrono`; performances by individual centuries: for example, [16xx](http://croala.ffzg.unizg.hr/basex/dramachrono/16), RESTXQ source script: [DramataChronoSaeculum.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChronoSaeculum.xq), main XQuery function `drama:dramachronosaec`
+3. Performances by title: [dramatituli](http://croala.ffzg.unizg.hr/basex/dramatituli), RESTXQ source script: [DramataAlphabetice.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataAlphabetice.xq), main XQuery function `drama:dramatituli`
+4. Performances by place: TBA
+5. Thematic analysis: TBA
+2. List sources and secondary bibliography: [dramabib](http://croala.ffzg.unizg.hr/basex/dramabib)
 
 ## Queries and RESTXQ pages
 Each query in the database is represented by a HTML page on the croala.ffzg.unizg.hr server. The page is rendered by a RESTXQ script.
