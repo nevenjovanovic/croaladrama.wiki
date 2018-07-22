@@ -14,9 +14,22 @@ It turns out, however, that there are records for 686 performances of plays in L
 
 # Technical details on exploratory data analysis pages
 
-1. Landing page: [drama](http://croala.ffzg.unizg.hr/basex/drama), RESTXQ source script: [croalaDramaStart.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/croalaDramaStart.xq), main XQuery functions `drama:dramachrono3, drama:tablesaeculum`
-2. Performances in chronological order: [dramachrono2](http://croala.ffzg.unizg.hr/basex/dramachrono2), RESTXQ source script [DramataChrono2.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChrono2.xq), main XQuery function `drama:dramachrono`; performances by individual centuries: for example, [16xx](http://croala.ffzg.unizg.hr/basex/dramachrono/16), RESTXQ source script: [DramataChronoSaeculum.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChronoSaeculum.xq), main XQuery function `drama:dramachronosaec`
-3. Performances by title: [dramatituli](http://croala.ffzg.unizg.hr/basex/dramatituli), RESTXQ source script: [DramataAlphabetice.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataAlphabetice.xq), main XQuery function `drama:dramatituli`
+Main XQuery functions are in [drama.xqm](https://github.com/nevenjovanovic/croaladrama/blob/master/repo/drama.xqm) XQuery module.
+
+Additional functions (adapted from the [FunctX collection](http://www.functx.com/)) are in [dramahelp.xqm](https://github.com/nevenjovanovic/croaladrama/blob/master/repo/dramahelp.xqm).
+
+1. Landing page: [drama](http://croala.ffzg.unizg.hr/basex/drama)
+   2. RESTXQ source script: [croalaDramaStart.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/croalaDramaStart.xq)
+   3. main XQuery functions `drama:dramachrono3, drama:tablesaeculum`
+2. Performances in chronological order: [dramachrono2](http://croala.ffzg.unizg.hr/basex/dramachrono2)
+  2. RESTXQ source script [DramataChrono2.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChrono2.xq)
+  3. main XQuery function `drama:dramachrono`
+  4. performances by individual centuries -- for example, [16xx](http://croala.ffzg.unizg.hr/basex/dramachrono/16)
+  5. RESTXQ source script: [DramataChronoSaeculum.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataChronoSaeculum.xq)
+  6. main XQuery function `drama:dramachronosaec`
+3. Performances by title: [dramatituli](http://croala.ffzg.unizg.hr/basex/dramatituli)
+   1. RESTXQ source script: [DramataAlphabetice.xq](https://github.com/nevenjovanovic/croaladrama/blob/master/scripts/DramataAlphabetice.xq)
+   1. main XQuery function `drama:dramatituli`
 4. Performances by place: TBA
 5. Thematic analysis: TBA
 2. List sources and secondary bibliography: [dramabib](http://croala.ffzg.unizg.hr/basex/dramabib)
