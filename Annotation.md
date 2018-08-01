@@ -95,3 +95,14 @@ A critical note, prepared by our team, remarks that the sources differ slightly.
 The `relatedItem` group holds references to the relevant literature, each reference again recorded in a `bibl` element, and fully bibliographically described elsewhere.
 
 Finally, the `ref` element points to our original source -- the entry number 237 in the Repertoire of the Croatian Theatre.
+
+# Why XML?
+
+For each format of recording data there are pros and cons. We decided on XML because: 
+
+  * it provides *flexibility* (we don't have to have all the same fields in a record, and we can have a number of well separated "subfields" within a field)
+  * it makes it easy to provide *both uniquely identifiable and human readable* data
+  * it has a *reliable tool* [oXygen editor](https://www.oxygenxml.com/)) which the team has mastered -- the tool ensures that XML is well-formed and valid, both for the TEI XML Schema and for our "constrained" subset of it
+  * finally, it is relatively easy to reshape XML to prepare HTML presentations of data such as may be seen on the [CroALa Drama](http://croala.ffzg.unizg.hr/basex/drama) site; for this, again, the [BaseX Framework](http://basex.org/) is of great help, once you learn how to use it
+  
+  
