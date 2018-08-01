@@ -39,3 +39,7 @@ Each query in the database is represented by a HTML page on the croala.ffzg.uniz
 
 ## The database
 Data on performances is collected in an XML database and analysed with BaseX running various XQuery scripts.
+
+## The annotations
+
+A typical, simple record of a drama performance is annotated using the TEI XML elements; our selection is described on the [Annotation](https://github.com/nevenjovanovic/croaladrama/wiki/Annotation) page.

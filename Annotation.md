@@ -9,7 +9,7 @@ Here we describe how our records look like, what does each part of a record do, 
 
 The main part of our collection are records of performances, culled from our [sources](http://croala.ffzg.unizg.hr/basex/dramabib).
 
-A record might look like this:
+A record might look like this (it is taken from the <https://github.com/nevenjovanovic/croaladrama/blob/master/data/manifestacije/drama_performances.xml> file):
 
 ```xml
 
