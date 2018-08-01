@@ -1,7 +1,6 @@
 # Annotation model of Croatian Latin drama collection
 
-Neven Jovanović
-Faculty of Humanities and Social Sciences, University of Zagreb, Croatia
+[Neven Jovanović](http://orcid.org/0000-0002-9119-399X), Faculty of Humanities and Social Sciences, University of Zagreb, Croatia
 
 Here we describe how our records look like, what does each part of a record do, and show why we have chosen that format.
 
