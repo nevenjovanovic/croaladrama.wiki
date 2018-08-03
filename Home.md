@@ -1,6 +1,7 @@
 # Croatian Latin drama: a repository of data on performances
 
-Neven Jovanović, Nina Čengić
+[Neven Jovanović](http://orcid.org/0000-0002-9119-399X), Nina Čengić
+
 Faculty of Humanities and Social Sciences, University of Zagreb, Croatia
 
 ## Background
