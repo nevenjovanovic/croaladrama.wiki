@@ -10,7 +10,16 @@ In the Early Modern period, Croatia was part of the Kingdom of Hungary - actuall
 
 The Neo-Latin theatre in Croatia was not considered as a research subject at all until 2016. There are at least four reasons for the lack of interest. First, the theatre historians thought primarily about drama in the national language; second, they thought more about texts and their authors, and less about performances -- but there are few preserved texts of Neo-Latin theatre, and they are anonymous; third, the literary historians valued originality and beauty over mere functionality and engagement, they considered "educational theatre" as something of inherently little aesthetic value. Finally, there were ideological obstacles: Latin was perceived as language of the elite, "estranged from the people"; the role of religious orders in educating the nation was, for a long time, admitted only grudgingly and with suspicion.
 
-It turns out, however, that there are records for 686 performances of plays in Latin, the majority of them taking place from 1607 to 1805, in Jesuit colleges in Zagreb (304), Varaždin (175), Rijeka (121), and Požega (69).
+It turns out, however, that there are records for 687 performances of plays in Latin, the majority of them taking place from 1607 to 1805, in Jesuit colleges in Zagreb (305), Varaždin (175), Rijeka (121), and Požega (69).
+
+Selected queries in the database are presented in the CroALa portal: <http://croala.ffzg.unizg.hr/basex/drama>.
+
+# Papers
+
+Analyses of the corpus were presented in the following papers:
+
+  * Nina Čengić and Neven Jovanović, Traces of Japan in Croatian Latin School Drama 1600–1800, [Japan on the Jesuit stage](http://neolatin.lbg.ac.at/past-conferences/japan-jesuit-stage), Vienna, Austria, 28-29 June 2018: the [paper](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180629viennapaper.md) and [slides](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180629_japan_croatia_slides.pdf)
+  * Neven Jovanović, De corpore dramatum Latinorum in Croatia actorum restituendo, [17th IANLS conference](http://eventos.uclm.es/6255/detail/17th-international-congress-of-the-international-association-for-neo-latin-studies.html), Albacete, Spain, 31 August 2018: the [paper](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/2018ianls_albacete.md) and [slides](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180731_ianls_croatia_drama_slides.pdf)
 
 # Technical details on exploratory data analysis pages
 
