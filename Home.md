@@ -23,7 +23,7 @@ Analyses of the corpus were presented in the following papers:
   
 # Explanation of a record
 
-Collected records of performances were encoded using TEI XML elements. A commented example is on the [Annotation](Annotation.md) page.
+Collected records of performances were encoded using TEI XML elements. A commented example is on the [Annotation](Annotation) page.
 
 # Technical details on exploratory data analysis pages
 
