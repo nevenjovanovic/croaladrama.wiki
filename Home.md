@@ -20,6 +20,10 @@ Analyses of the corpus were presented in the following papers:
 
   * Nina Čengić and Neven Jovanović, Traces of Japan in Croatian Latin School Drama 1600–1800, [Japan on the Jesuit stage](http://neolatin.lbg.ac.at/past-conferences/japan-jesuit-stage), Vienna, Austria, 28-29 June 2018: the [paper](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180629viennapaper.md) and [slides](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180629_japan_croatia_slides.pdf)
   * Neven Jovanović, De corpore dramatum Latinorum in Croatia actorum restituendo, [17th IANLS conference](http://eventos.uclm.es/6255/detail/17th-international-congress-of-the-international-association-for-neo-latin-studies.html), Albacete, Spain, 31 August 2018: the [paper](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/2018ianls_albacete.md) and [slides](https://github.com/nevenjovanovic/croaladrama/blob/master/docs/20180731_ianls_croatia_drama_slides.pdf)
+  
+# Explanation of a record
+
+Collected records of performances were encoded using TEI XML elements. A commented example is on the [Annotation](Annotation.md) page.
 
 # Technical details on exploratory data analysis pages
 
